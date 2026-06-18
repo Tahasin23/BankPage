@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Direct Banking Login</title>
+    <link rel="stylesheet" href="direct.css">
+</head>
+
+<body>
+
+    <main class="login-page">
+
+        <section class="left-panel">
+
+            <div class="brand-area">
+                <div class="brand-mark">D</div>
+                <div>
+                    <h2>Dhaka Bank</h2>
+                    <p>Direct Banking</p>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <span class="tag">Secure Digital Banking</span>
+
+                <h1>Bank smarter with secure direct access.</h1>
+
+                <p>
+                    Manage your banking needs through a clean, secure and convenient digital banking experience.
+                </p>
+
+                <div class="feature-list">
+                    <div>
+                        <span>✓</span>
+                        <p>Account access</p>
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        <p>Fund transfer</p>
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        <p>Bill payment</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="right-panel">
+
+            <form class="login-card" onsubmit="return false;">
+
+                <div class="card-header">
+                    <h2>Login</h2>
+                    <p>Access your Direct Banking account securely</p>
+                </div>
+
+                <div class="input-group">
+                    <label for="username">User Name</label>
+                    <input type="text" id="username" placeholder="Enter username">
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+
+                    <div class="password-box">
+                        <input type="password" id="password" placeholder="Enter password">
+                        <button type="button" class="btn-grad" onclick="togglePassword()">Show</button>
+                    </div>
+                </div>
+
+              
+
+                <div class="captcha-area">
+                    <div>
+                        <label>Answer Security Question</label>
+                        <div class="captcha-box" id="captchaText">69 + 02 = ?</div>
+                    </div>
+
+                    <button type="button" class="refresh-btn btn-grad" onclick="refreshCaptcha()">↻</button>
+                </div>
+
+                <div class="input-group">
+                    <input type="text" placeholder="Enter answer">
+                </div>
+
+                <button type="submit" class="signin-btn btn-grad">
+                    Sign In
+                </button>
+
+                <div class="help-line">
+                    <p>
+                        For queries please call <strong>16474</strong> or email
+                        <strong>inquiry.ib@dhakabank.com.bd</strong>
+                    </p>
+                </div>
+
+            </form>
+
+            <div class="security-card">
+                <h3>Security Tips</h3>
+
+                <ul>
+                    <li>Never share your password or OTP.</li>
+                    <li>Always check the website address before login.</li>
+                    <li>Use a strong password and change it regularly.</li>
+                </ul>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script>
+        function togglePassword() {
+            const password = document.getElementById("password");
+            const button = event.target;
+
+            if (password.type === "password") {
+                password.type = "text";
+                button.textContent = "Hide";
+            } else {
+                password.type = "password";
+                button.textContent = "Show";
+            }
+        }
+
+        function refreshCaptcha() {
+            const num1 = Math.floor(Math.random() * 90) + 10;
+            const num2 = Math.floor(Math.random() * 10) + 1;
+
+            document.getElementById("captchaText").textContent = `${num1} + ${num2} = ?`;
+        }
+    </script>
+
+</body>
+
+</html>

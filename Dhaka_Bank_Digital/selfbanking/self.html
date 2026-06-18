@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhaka Bank Self Banking</title>
+    <link rel="stylesheet" href="self.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="../index.html">
+                <img src="../DBlogo.png"
+                alt="Dhaka Bank Logo">
+            </a>
+            
+        </div>
+
+        <div class="nav-actions">
+
+            <button class="nav-small-btn" onclick="showLocalNumber()">For Local Help</button>
+            <span class="nav-number" id="localNumber">16474</span>
+
+            <button class="nav-small-btn" onclick="showOverseasNumber()">Overseas</button>
+            <span class="nav-number" id="overseasNumber">+8809678016474</span>
+
+            <button class="digital-btn" onclick="toggleMenu()">☰ Digital Services</button>
+
+        </div>
+
+        <div class="service-menu" id="serviceMenu">
+
+            <a href="../goapp/go.html" class="service-card">
+                <span>GO+</span>
+                <h4>Dhaka Bank GO Plus</h4>
+                <p>App based banking with utility bill payments and fund transfer.</p>
+            </a>
+
+            <a href="../DirectBanking/direct.html" class="service-card">
+                <span>DB</span>
+                <h4>Direct Banking</h4>
+                <p>Internet based banking solution for customers.</p>
+            </a>
+
+            <a href="../nanosaving/nano.html" class="service-card">
+                <span>NS</span>
+                <h4>Nano Saving Scheme</h4>
+                <p>Digital deposit product in partnership with bKash.</p>
+            </a>
+
+            <a href="../ezyBanking/ezy.html" class="service-card">
+                <span>EZ</span>
+                <h4>ezyBank</h4>
+                <p>e-KYC based instant account opening solution.</p>
+            </a>
+
+            <a href="../DhakaBankSolution/sol.html" class="service-card">
+                <span>CS</span>
+                <h4>Dhaka Bank C Solution</h4>
+                <p>Cash management solution for corporate clients.</p>
+            </a>
+
+            <a href="../erin/erin.html" class="service-card">
+                <span>ER</span>
+                <h4>e-Rin</h4>
+                <p>Digital device financing and loan service.</p>
+            </a>
+
+            <a href="../mfs/index.html" class="service-card">
+                <span>MFS</span>
+                <h4>Mobile Financial Services</h4>
+                <p>Transfer and receive funds using mobile wallet platforms.</p>
+            </a>
+
+            <a href="self.html" class="service-card active-service">
+                <span>SB</span>
+                <h4>Self Banking</h4>
+                <p>Online self-service banking options from home.</p>
+            </a>
+
+            <a href="../Tution/index.html" class="service-card">
+                <span>TP</span>
+                <h4>Tuition Pay</h4>
+                <p>Online tuition fee collection system.</p>
+            </a>
+
+            <a href="../onlinebasedAcc/account.html" class="service-card">
+                <span>OA</span>
+                <h4>Online Account Opening</h4>
+                <p>Open account from home and apply for services.</p>
+            </a>
+
+            <a href="../billtocash/bill.html" class="service-card">
+                <span>BC</span>
+                <h4>Bills-to-Cash</h4>
+                <p>Supplier financing against approved invoices.</p>
+            </a>
+
+            <a href="../digi-rin/digi-rin.html" class="service-card">
+                <span>DR</span>
+                <h4>digi-rin</h4>
+                <p>Digital loan application through Artha Credit platform.</p>
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <section class="hero-section">
+
+            <div class="hero-text">
+                <span class="hero-tag">Digital Self Service</span>
+                <h1>Dhaka Bank Self Banking</h1>
+                <p>
+                    Simple, secure and convenient banking services that you can access anytime,
+                    anywhere without visiting a branch.
+                </p>
+            </div>
+
+            <div class="hero-image-box">
+                <img src="hero-img.avif"
+                    alt="Self Banking Laptop">
+            </div>
+
+        </section>
+
+
+        <section class="intro-section">
+
+            <span class="section-icon">💻</span>
+            <h2><span>Self Banking</span> Services</h2>
+            <p>
+                Explore a wide range of self-service options designed to make your banking experience
+                faster, easier and more convenient.
+            </p>
+
+        </section>
+
+
+        <section class="service-list">
+
+            <div class="info-row">
+                <div class="info-img">
+                    <img src="DPS.avif"
+                        alt="Open DPS Account">
+                </div>
+
+                <div class="info-title">
+                    <span>01</span>
+                    <h3>Open DPS Account</h3>
+                </div>
+
+                <div class="info-desc">
+                    <p>
+                        Open a DPS account online and start building your savings with discipline.
+                        It helps customers save regularly for future goals through a structured deposit plan.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="info-row">
+                <div class="info-img">
+                    <img src="FDR.avif"
+                        alt="Open FDR Account">
+                </div>
+
+                <div class="info-title">
+                    <span>02</span>
+                    <h3>Open FDR Account</h3>
+                </div>
+
+                <div class="info-desc">
+                    <p>
+                        Open a Fixed Deposit Receipt account online and earn returns on your savings.
+                        Choose your preferred tenure and enjoy a secure fixed deposit facility.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="info-row">
+                <div class="info-img">
+                    <img src="Monthly-Income.avif"
+                        alt="Open Monthly Income Deposit">
+                </div>
+
+                <div class="info-title">
+                    <span>03</span>
+                    <h3>Open Monthly Income Deposit</h3>
+                </div>
+
+                <div class="info-desc">
+                    <p>
+                        Open a Monthly Income Deposit account and enjoy regular monthly payouts.
+                        It is a useful option for customers who want steady income from their savings.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="info-row">
+                <div class="info-img">
+                    <img src="Apply-Card.avif"
+                        alt="Apply for Card">
+                </div>
+
+                <div class="info-title">
+                    <span>04</span>
+                    <h3>Apply for Card</h3>
+                </div>
+
+                <div class="info-desc">
+                    <p>
+                        Apply for a Dhaka Bank credit card or debit card online.
+                        Customers can choose the card that matches their lifestyle and banking needs.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="info-row">
+                <div class="info-img">
+                    <img src="Active-Card.avif"
+                        alt="Activate Card">
+                </div>
+
+                <div class="info-title">
+                    <span>05</span>
+                    <h3>Activate Card</h3>
+                </div>
+
+                <div class="info-desc">
+                    <p>
+                        Activate your Dhaka Bank credit card or debit card online.
+                        This service helps customers start using their cards quickly and securely.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="info-row">
+                <div class="info-img">
+                    <img src="Submit-Tax.avif"
+                        alt="Submit Tax Acknowledgement">
+                </div>
+
+                <div class="info-title">
+                    <span>06</span>
+                    <h3>Submit Tax Acknowledgement Slip or Certificate</h3>
+                </div>
+
+                <div class="info-desc">
+                    <p>
+                        Submit your tax acknowledgement slip or certificate online.
+                        It helps customers update tax-related information with the bank securely.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="info-row">
+                <div class="info-img">
+                    <img src="ELC.avif"
+                        alt="Electronic Form C">
+                </div>
+
+                <div class="info-title">
+                    <span>07</span>
+                    <h3>Electronic Form C</h3>
+                </div>
+
+                <div class="info-desc">
+                    <p>
+                        Submit your Electronic Form C online for inward remittance declaration.
+                        This makes the process faster and easier while maintaining compliance requirements.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="info-row">
+                <div class="info-img">
+                    <img src="National-ID.avif"
+                        alt="Submit National ID">
+                </div>
+
+                <div class="info-title">
+                    <span>08</span>
+                    <h3>Submit National ID</h3>
+                </div>
+
+                <div class="info-desc">
+                    <p>
+                        Upload your National ID online to fulfill compliance requirements.
+                        This service helps customers submit identity documents conveniently.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="info-row">
+                <div class="info-img">
+                    <img src="Toll.avif"
+                        alt="D-Toll Service">
+                </div>
+
+                <div class="info-title">
+                    <span>09</span>
+                    <h3>D-Toll Service</h3>
+                </div>
+
+                <div class="info-desc">
+                    <p>
+                        Register your Dhaka Bank account to recharge your D-Toll account online.
+                        This allows customers to enjoy a smoother and cashless toll payment experience.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="self.js"></script>
+
+</body>
+
+</html>

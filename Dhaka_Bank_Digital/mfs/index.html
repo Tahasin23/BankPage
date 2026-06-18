@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhaka Bank DPS Payment Process Flow</title>
+    <link rel="stylesheet" href="dps.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="nav-top">
+
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../DBlogo.png"
+                        alt="Dhaka Bank Logo">
+                </a>
+            </div>
+
+            <div class="right-section">
+
+                <div class="top-header">
+                    <button class="help-text btn-grad" onclick="num()">For Local Help</button>
+                    <span class="num" id="num">16474</span>
+
+                    <button type="button" class="help-text help-button btn-grad"
+                        onclick="displaynum()">Overseas</button>
+                    <span class="number" id="help-text">+8809678016474</span>
+<button class="menu-btn btn-grad" onclick="toggleMenu()">
+                        ☰ Digital Services
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="bottom-header service-menu" id="bottomMenu">
+
+            <div class="service-menu-title">
+                <h3>Digital Banking Services</h3>
+                <p>For all your banking needs</p>
+            </div>
+
+            <div class="service-grid">
+
+                <a href="../goapp/go.html" class="service-link ">
+                    <span>GO+</span>
+                    <h4>Dhaka Bank GO Plus</h4>
+                    <p>App based banking with utility bill payments and fund transfer to mobile wallet.</p>
+                </a>
+
+                <a href="../DirectBanking/direct.html" class="service-link">
+                    <span>DB</span>
+                    <h4>Direct Banking</h4>
+                    <p>Internet based banking solutions for customers to save time and effort.</p>
+                </a>
+
+                <a href="../nanosaving/nano.html" class="service-link">
+                    <span>NS</span>
+                    <h4>Nano Saving Scheme</h4>
+                    <p>A digital deposit product in partnership with bKash Limited.</p>
+                </a>
+
+                <a href="../ezyBanking/ezy.html" class="service-link">
+                    <span>EZ</span>
+                    <h4>ezyBank</h4>
+                    <p>e-KYC based instant account opening through mobile app based solution.</p>
+                </a>
+
+                <a href="../DhakaBankSolution/sol.html" class="service-link">
+                    <span>DS</span>
+                    <h4>Dhaka Bank Solution</h4>
+                    <p>Online cash management solution for corporate clients and bulk payments.</p>
+                </a>
+
+                <a href="../erin/erin.html" class="service-link">
+                    <span>ER</span>
+                    <h4>e-Rin</h4>
+                    <p>Country's first financially inclusive digital bank loan service.</p>
+                </a>
+
+                <a href="index.html" class="service-link active-service">
+                    <span>MFS</span>
+                    <h4>Mobile Financial Services</h4>
+                    <p>Transfer and receive fund easily from multiple mobile wallet platforms.</p>
+                </a>
+
+                <a href="../selfbanking/self.html" class="service-link">
+                    <span>SB</span>
+                    <h4>Self Banking</h4>
+                    <p>Online DPS and FDR account opening from home.</p>
+                </a>
+
+                <a href="../Tution/index.html" class="service-link">
+                    <span>TP</span>
+                    <h4>Tuition Pay</h4>
+                    <p>Online tuition fee collection and management system for educational institutions.</p>
+                </a>
+
+                <a href="../onlinebasedAcc/account.html" class="service-link">
+                    <span>OA</span>
+                    <h4>Online Account Opening</h4>
+                    <p>Open account from home and receive welcome pack from home.</p>
+                </a>
+
+                <a href="../billtocash/bill.html" class="service-link">
+                    <span>BC</span>
+                    <h4>Bills-to-Cash</h4>
+                    <p>Financing solution initiated by corporate anchor to assist suppliers.</p>
+                </a>
+
+                <a href="../digi-rin/digi-rin.html" class="service-link">
+                    <span>DR</span>
+                    <h4>digi-rin</h4>
+                    <p>Digital loan application process through the Artha Credit platform.</p>
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <main>
+
+        <section class="dps-hero">
+            <div class="hero-copy">
+                <span class="page-tag">DPS Payment Process Flow</span>
+                <h1>ডিপিএস কিস্তি পেমেন্ট এখন আরও সহজ</h1>
+                <p>
+                    বিকাশ, নগদ ও রকেট অ্যাপ ব্যবহার করে আপনার ঢাকা ব্যাংক অ্যাকাউন্টে ডিপিএস কিস্তির টাকা পাঠানোর
+                    ধাপগুলো এক জায়গায় পরিষ্কারভাবে দেখুন। নির্ধারিত তারিখে ঢাকা ব্যাংক আপনার ডিপিএস কিস্তির টাকা কর্তন করবে।
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#platforms" class="primary-btn">প্রক্রিয়া দেখুন</a>
+                    <a href="#pdf-pages" class="secondary-btn">PDF Flow দেখুন</a>
+                </div>
+            </div>
+
+            <div class="hero-panel">
+                <div class="mini-card pink">
+                    <h3>bKash</h3>
+                    <p>Charge 1.25%</p>
+                </div>
+                <div class="mini-card orange">
+                    <h3>Nagad</h3>
+                    <p>Charge 1.00%</p>
+                </div>
+                <div class="mini-card purple">
+                    <h3>Rocket</h3>
+                    <p>Charge 1.80%</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="notice-box">
+            <div class="notice-icon">!</div>
+            <p>
+                দয়া করে ডিপিএস কিস্তির সমপরিমাণ টাকা ঢাকা ব্যাংক অ্যাকাউন্টে রাখুন।
+                ঢাকা ব্যাংক নির্দিষ্ট তারিখে আপনার ডিপিএস-এর টাকা কর্তন করে নিবে।
+            </p>
+        </section>
+
+        <section class="platform-section" id="platforms">
+            <div class="section-heading">
+                <span>Payment Channels</span>
+                <h2>আপনার পছন্দের MFS অ্যাপ নির্বাচন করুন</h2>
+                <p>প্রতিটি কার্ডে ক্লিক করলে সংশ্লিষ্ট প্রক্রিয়া ও PDF flow দেখা যাবে।</p>
+            </div>
+
+            <div class="channel-tabs">
+                <button class="tab-btn active" data-target="bkash">bKash</button>
+                <button class="tab-btn" data-target="nagad">Nagad</button>
+                <button class="tab-btn" data-target="rocket">Rocket</button>
+            </div>
+
+            <div class="channel-content active" id="bkash">
+                <div class="channel-summary bkash-theme">
+                    <div>
+                        <span class="channel-label">bKash Payment</span>
+                        <h3>বিকাশ থেকে ঢাকা ব্যাংক অ্যাকাউন্টে ডিপিএস টাকা পাঠান</h3>
+                        <p>
+                            প্রথমে বিকাশ অ্যাপে আপনার ঢাকা ব্যাংক অ্যাকাউন্ট যুক্ত করুন। এরপর Transfer Money থেকে
+                            Bank Account নির্বাচন করে Dhaka Bank-এ ডিপিএস কিস্তির টাকা পাঠান।
+                        </p>
+                    </div>
+                    <div class="charge-pill">Charge 1.25%</div>
+                </div>
+
+                <div class="step-grid">
+                    <div class="step-card"><span>01</span><p>বিকাশ মেনু খুলুন</p></div>
+                    <div class="step-card"><span>02</span><p>Transfer Money নির্বাচন করুন</p></div>
+                    <div class="step-card"><span>03</span><p>Bank Account নির্বাচন করুন</p></div>
+                    <div class="step-card"><span>04</span><p>Dhaka Bank নির্বাচন করুন</p></div>
+                    <div class="step-card"><span>05</span><p>অ্যাকাউন্ট নম্বর দিন</p></div>
+                    <div class="step-card"><span>06</span><p>OTP ও PIN দিয়ে নিশ্চিত করুন</p></div>
+                    <div class="step-card"><span>07</span><p>ডিপিএস কিস্তির টাকা লিখুন</p></div>
+                    <div class="step-card"><span>08</span><p>টাকা ট্রান্সফার সম্পন্ন করুন</p></div>
+                </div>
+            </div>
+
+            <div class="channel-content" id="nagad">
+                <div class="channel-summary nagad-theme">
+                    <div>
+                        <span class="channel-label">Nagad Payment</span>
+                        <h3>নগদ অ্যাপ থেকে ঢাকা ব্যাংক অ্যাকাউন্টে ডিপিএস টাকা পাঠান</h3>
+                        <p>
+                            নগদ মেনু থেকে Payment, Bill Pay, Bank & FI এবং Dhaka Bank নির্বাচন করে আপনার ঢাকা ব্যাংক
+                            অ্যাকাউন্ট নম্বর, প্রোডাক্ট টাইপ এবং ডিপিএস কিস্তির টাকা দিয়ে পেমেন্ট সম্পন্ন করুন।
+                        </p>
+                    </div>
+                    <div class="charge-pill">Charge 1.00%</div>
+                </div>
+
+                <div class="step-grid">
+                    <div class="step-card"><span>01</span><p>নগদ মেনু খুলুন</p></div>
+                    <div class="step-card"><span>02</span><p>Payment নির্বাচন করুন</p></div>
+                    <div class="step-card"><span>03</span><p>Bill Pay নির্বাচন করুন</p></div>
+                    <div class="step-card"><span>04</span><p>Bank & FI নির্বাচন করুন</p></div>
+                    <div class="step-card"><span>05</span><p>Dhaka Bank নির্বাচন করুন</p></div>
+                    <div class="step-card"><span>06</span><p>অ্যাকাউন্ট নম্বর দিন</p></div>
+                    <div class="step-card"><span>07</span><p>DPS প্রোডাক্ট টাইপ দিন</p></div>
+                    <div class="step-card"><span>08</span><p>PIN দিয়ে পেমেন্ট সম্পন্ন করুন</p></div>
+                </div>
+            </div>
+
+            <div class="channel-content" id="rocket">
+                <div class="channel-summary rocket-theme">
+                    <div>
+                        <span class="channel-label">Rocket Payment</span>
+                        <h3>রকেট অ্যাপ থেকে ঢাকা ব্যাংক অ্যাকাউন্টে ডিপিএস টাকা পাঠান</h3>
+                        <p>
+                            Rocket Menu থেকে Bank Transfer নির্বাচন করে Other Bank Account, Dhaka Bank, অ্যাকাউন্ট নম্বর,
+                            টাকার পরিমাণ ও PIN দিয়ে ডিপিএস কিস্তির টাকা ট্রান্সফার করুন।
+                        </p>
+                    </div>
+                    <div class="charge-pill">Charge 1.80%</div>
+                </div>
+
+                <div class="step-grid">
+                    <div class="step-card"><span>01</span><p>রকেট মেনু খুলুন</p></div>
+                    <div class="step-card"><span>02</span><p>Bank Transfer নির্বাচন করুন</p></div>
+                    <div class="step-card"><span>03</span><p>Other Bank Account নির্বাচন করুন</p></div>
+                    <div class="step-card"><span>04</span><p>Dhaka Bank নির্বাচন করুন</p></div>
+                    <div class="step-card"><span>05</span><p>অ্যাকাউন্ট নম্বর দিন</p></div>
+                    <div class="step-card"><span>06</span><p>টাকার পরিমাণ লিখুন</p></div>
+                    <div class="step-card"><span>07</span><p>Submit করুন</p></div>
+                    <div class="step-card"><span>08</span><p>PIN দিয়ে নিশ্চিত করুন</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pdf-section" id="pdf-pages">
+            <div class="section-heading">
+                <span>Original PDF Flow</span>
+                <h2>সম্পূর্ণ PDF প্রক্রিয়া</h2>
+                <p>নিচে PDF-এর তিনটি পেজ ওয়েবপেজে ছবির মতো পরিষ্কারভাবে যুক্ত করা হয়েছে।</p>
+            </div>
+
+            <div class="pdf-grid">
+                <article class="pdf-card bkash-border">
+                    <div class="pdf-card-head">
+                        <h3>bKash Flow</h3>
+                        <span>Page 1</span>
+                    </div>
+                    <img src="assets/page-1.png" alt="bKash DPS payment process flow">
+                </article>
+
+                <article class="pdf-card nagad-border">
+                    <div class="pdf-card-head">
+                        <h3>Nagad Flow</h3>
+                        <span>Page 2</span>
+                    </div>
+                    <img src="assets/page-2.png" alt="Nagad DPS payment process flow">
+                </article>
+
+                <article class="pdf-card rocket-border">
+                    <div class="pdf-card-head">
+                        <h3>Rocket Flow</h3>
+                        <span>Page 3</span>
+                    </div>
+                    <img src="assets/page-3.png" alt="Rocket DPS payment process flow">
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="dps.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhaka Bank Digi-Rin</title>
+    <link rel="stylesheet" href="digi-rin.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="nav-top">
+
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../DBlogo.png"
+                        alt="Dhaka Bank Logo">
+                </a>
+            </div>
+
+            <div class="right-section">
+
+                <div class="top-header">
+                    <button class="help-text btn-grad" onclick="num()">For Local Help</button>
+                    <span class="num" id="num">16474</span>
+
+                    <button type="button" class="help-text help-button btn-grad"
+                        onclick="displaynum()">Overseas</button>
+                    <span class="number" id="help-text">+8809678016474</span>
+<button class="menu-btn btn-grad" onclick="toggleMenu()">
+                        ☰ Digital Services
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="bottom-header service-menu" id="bottomMenu">
+
+            <div class="service-menu-title">
+                <h3>Digital Banking Services</h3>
+                <p>For all your banking needs</p>
+            </div>
+
+            <div class="service-grid">
+
+                <a href="../goapp/go.html" class="service-link">
+                    <span>GO+</span>
+                    <h4>Dhaka Bank GO Plus</h4>
+                    <p>App based banking with utility bill payments and fund transfer to mobile wallet.</p>
+                </a>
+
+                <a href="../DirectBanking/direct.html" class="service-link">
+                    <span>DB</span>
+                    <h4>Direct Banking</h4>
+                    <p>Internet based banking solutions for customers to save time and effort.</p>
+                </a>
+
+                <a href="../nanosaving/nano.html" class="service-link">
+                    <span>NS</span>
+                    <h4>Nano Saving Scheme</h4>
+                    <p>A digital deposit product in partnership with bKash Limited.</p>
+                </a>
+
+                <a href="../ezyBanking/ezy.html" class="service-link">
+                    <span>EZ</span>
+                    <h4>ezyBank</h4>
+                    <p>e-KYC based instant account opening through mobile app based solution.</p>
+                </a>
+
+                <a href="../DhakaBankSolution/sol.html" class="service-link">
+                    <span>DS</span>
+                    <h4>Dhaka Bank Solution</h4>
+                    <p>Online cash management solution for corporate clients and bulk payments.</p>
+                </a>
+
+                <a href="../erin/erin.html" class="service-link">
+                    <span>ER</span>
+                    <h4>e-Rin</h4>
+                    <p>Country's first financially inclusive digital bank loan service.</p>
+                </a>
+
+                <a href="../mfs/index.html" class="service-link">
+                    <span>MFS</span>
+                    <h4>Mobile Financial Services</h4>
+                    <p>Transfer and receive fund easily from multiple mobile wallet platforms.</p>
+                </a>
+
+                <a href="../selfbanking/self.html" class="service-link">
+                    <span>SB</span>
+                    <h4>Self Banking</h4>
+                    <p>Online DPS and FDR account opening from home.</p>
+                </a>
+
+                <a href="../Tution/index.html" class="service-link">
+                    <span>TP</span>
+                    <h4>Tuition Pay</h4>
+                    <p>Online tuition fee collection and management system for educational institutions.</p>
+                </a>
+
+                <a href="../onlinebasedAcc/account.html" class="service-link">
+                    <span>OA</span>
+                    <h4>Online Account Opening</h4>
+                    <p>Open account from home and receive welcome pack from home.</p>
+                </a>
+
+                <a href="../billtocash/bill.html" class="service-link">
+                    <span>BC</span>
+                    <h4>Bills-to-Cash</h4>
+                    <p>Financing solution initiated by corporate anchor to assist suppliers.</p>
+                </a>
+
+                <a href="digi-rin.html" class="service-link active-service">
+                    <span>DR</span>
+                    <h4>digi-rin</h4>
+                    <p>Digital loan application process through the Artha Credit platform.</p>
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <section class="digi-hero">
+
+            <div class="hero-content">
+                <span class="hero-tag">SME Digital Loan Processing</span>
+
+                <h1>Dhaka Bank Digi-Rin</h1>
+
+                <p>
+                    A technology-based digital loan processing platform that helps banks onboard SME borrowers,
+                    assess credit risk, provide SME financing options, and process applications faster.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#overview" class="primary-btn">Explore Digi-Rin</a>
+                    <a href="#process" class="secondary-btn">View Process</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="platform-card">
+                    <div class="platform-top">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="platform-screen">
+                        <div class="screen-title">
+                            <h3>Artha Credit Platform</h3>
+                            <p>SME Loan Application</p>
+                        </div>
+
+                        <div class="screen-flow">
+                            <div class="flow-item active">Borrower</div>
+                            <div class="flow-line"></div>
+                            <div class="flow-item">Risk</div>
+                            <div class="flow-line"></div>
+                            <div class="flow-item">Approval</div>
+                        </div>
+
+                        <div class="screen-stats">
+                            <div>
+                                <strong>Fast</strong>
+                                <p>Processing</p>
+                            </div>
+
+                            <div>
+                                <strong>Digital</strong>
+                                <p>Submission</p>
+                            </div>
+
+                            <div>
+                                <strong>Smart</strong>
+                                <p>Assessment</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section class="overview-section" id="overview">
+
+            <div class="overview-left">
+                <span class="section-label">Overview</span>
+                <h2>A smarter way to process SME loan applications</h2>
+
+                <p>
+                    Dhaka Bank has teamed up with Artha Solutions Pte Ltd., a Singapore-based technology-driven company,
+                    to use a unique, robust, and integrated technology-based platform for banks.
+                </p>
+
+                <p>
+                    The platform helps onboard borrowers, assess credit risk, and provide SMEs access to a wide range of
+                    financing options. The main objective is to reduce effort in onboarding SME borrowers and shorten the
+                    time required to process and approve applications.
+                </p>
+            </div>
+
+            <div class="overview-grid">
+
+                <div class="overview-card">
+                    <span>👥</span>
+                    <h3>Borrower Onboarding</h3>
+                    <p>Supports easier onboarding of SME borrowers through a digital journey.</p>
+                </div>
+
+                <div class="overview-card">
+                    <span>📊</span>
+                    <h3>Credit Risk Assessment</h3>
+                    <p>Helps assess credit risk through structured digital information.</p>
+                </div>
+
+                <div class="overview-card">
+                    <span>💼</span>
+                    <h3>SME Financing</h3>
+                    <p>Provides SMEs access to a wide range of financing options.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="process-section" id="process">
+
+            <div class="section-heading">
+                <span>Process</span>
+                <h2>How Digi-Rin works</h2>
+                <p>
+                    Under this process, the loan application is digitally submitted and processed in the Artha Credit
+                    platform.
+                </p>
+            </div>
+
+            <div class="process-timeline">
+
+                <div class="process-step">
+                    <span>01</span>
+                    <h3>Application submitted</h3>
+                    <p>
+                        The loan application is digitally submitted in the Artha Credit platform.
+                    </p>
+                </div>
+
+                <div class="process-step">
+                    <span>02</span>
+                    <h3>Application processed</h3>
+                    <p>
+                        The loan application is processed in the Artha Credit platform.
+                    </p>
+                </div>
+
+                <div class="process-step">
+                    <span>03</span>
+                    <h3>Credit officers receive documents</h3>
+                    <p>
+                        Credit officers receive the required documents and assessment materials.
+                    </p>
+                </div>
+
+                <div class="process-step">
+                    <span>04</span>
+                    <h3>Faster decision support</h3>
+                    <p>
+                        The process improves SME loan proposal processing time and efficiency.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="document-section">
+
+            <div class="document-left">
+                <span class="section-label">Documents</span>
+                <h2>Documents and outputs received by credit officers</h2>
+                <p>
+                    The platform prepares and provides structured documents and analytical outputs to support the credit team.
+                </p>
+            </div>
+
+            <div class="accordion-wrapper">
+
+                <div class="accordion-card active">
+                    <button class="accordion-header">
+                        <div class="accordion-title">
+                            <span class="accordion-icon">📄</span>
+                            <h3>Loan application template</h3>
+                        </div>
+                        <span class="accordion-symbol">−</span>
+                    </button>
+
+                    <div class="accordion-content">
+                        <p>
+                            A copy of the Dhaka Bank loan application template is prepopulated with the information
+                            already submitted in the loan application journey.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-card">
+                    <button class="accordion-header">
+                        <div class="accordion-title">
+                            <span class="accordion-icon">📈</span>
+                            <h3>Financial ratios</h3>
+                        </div>
+                        <span class="accordion-symbol">+</span>
+                    </button>
+
+                    <div class="accordion-content">
+                        <p>
+                            All financial ratios required for CRG and ICCR assessment are calculated and provided by
+                            Artha for submission to the credit team.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-card">
+                    <button class="accordion-header">
+                        <div class="accordion-title">
+                            <span class="accordion-icon">🏦</span>
+                            <h3>Bank statement analysis</h3>
+                        </div>
+                        <span class="accordion-symbol">+</span>
+                    </button>
+
+                    <div class="accordion-content">
+                        <p>
+                            Bank statement analysis is prepared for the bank statement of the borrower SME as well as
+                            the business owner, if submitted.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-card">
+                    <button class="accordion-header">
+                        <div class="accordion-title">
+                            <span class="accordion-icon">✅</span>
+                            <h3>Credit Assessment Memorandum</h3>
+                        </div>
+                        <span class="accordion-symbol">+</span>
+                    </button>
+
+                    <div class="accordion-content">
+                        <p>
+                            A copy of the Credit Assessment Memorandum, CAM, is generated in Artha’s own template along
+                            with details of credit scoring generated by Artha’s credit scoring engine.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="impact-section">
+
+            <div class="impact-box">
+                <span>Efficiency Impact</span>
+                <h2>Improved processing time and SME loan proposal efficiency</h2>
+                <p>
+                    This digital process can significantly improve the processing time and efficiency of SME loan
+                    proposals by reducing manual work, organizing submitted information, and supporting faster credit review.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="digi-rin.js"></script>
+</body>
+
+</html>
